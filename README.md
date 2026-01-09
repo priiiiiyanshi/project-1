@@ -1,5 +1,3 @@
-Theek hai 😄 ek aur beginner-level, super simple README lo:
-
 Simple Practice Program
 
 A basic project made for learning and practicing programming fundamentals.
